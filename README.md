@@ -1,4 +1,4 @@
-# Indra's Net 🌐
+# Indra's Net 
 
 A multi-agent simulation system where agents (nodes in a network graph) influence each other over time. Named after the Buddhist concept of Indra's Net (a metaphor for infinite interconnection), this system models how influence propagates through interconnected systems using a reflection-based consensus algorithm.
 
